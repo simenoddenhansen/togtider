@@ -13021,3 +13021,4 @@
 {"scrapedAt": "2026-12-07T01:44:28.754624+01:00", "totalBatches": 23, "failedBatches": 0, "totalRows": 2873, "completenessRatio": 1.0}
 {"scrapedAt": "2026-12-07T10:07:53.251367+01:00", "totalBatches": 23, "failedBatches": 0, "totalRows": 6705, "completenessRatio": 1.0}
 {"scrapedAt": "2026-12-08T00:25:22.249990+01:00", "totalBatches": 23, "failedBatches": 0, "totalRows": 4248, "completenessRatio": 1.0}
+{"scrapedAt": "2026-12-08T09:44:10.773582+01:00", "totalBatches": 23, "failedBatches": 0, "totalRows": 6666, "completenessRatio": 1.0}
